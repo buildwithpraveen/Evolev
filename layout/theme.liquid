@@ -12,7 +12,7 @@
 
     {%- render 'meta-tags' -%}
 
-    {{- content_for_header -}}
+    {{ content_for_header }}
 
     {%- render 'dynamic-css' -%}
     {{- 'reset.css' | asset_url | stylesheet_tag -}}
