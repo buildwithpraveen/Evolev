@@ -1,0 +1,10 @@
+{
+	"sections": {
+	  "image_banner": {
+	  "type": "banner"
+	  }
+  },
+  "order": [
+    "image_banner"
+  ]
+}
