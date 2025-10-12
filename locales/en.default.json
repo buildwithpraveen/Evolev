@@ -1,0 +1,41 @@
+{
+  "settings_schema": {
+    "global": {
+      "settings": {
+        "header_label": "Header",
+        "footer_label": "Footer",
+        "blur_label": "Blur",
+        "border_label": "Border",
+        "corner_radius": "Corner radius",
+        "opacity_label": "Opacity",
+        "padding_label": "Padding",
+        "margin_label" : "Margin",
+        "width_label": "Width",
+        "height_label": "Height",
+        "image_label": "Image",
+        "text_alignment" : {
+          "option_1": "Left",
+          "option_2": "Right",
+          "option_3": "Center",
+          "label": "Text alignment"
+        }
+      },
+      "logo": {
+        "label": "Logo",
+        "favicon": {
+          "label": "Favicon",
+          "info": "Displayed at 32 x 32px"
+        }
+      },
+      "typography": {
+        "name": "Typography",
+        "label": {
+          "font": "Font",
+          "scale": "Scale",
+          "body": "Body",
+          "headings": "Headings"
+        }
+      }
+    }
+  }
+}
